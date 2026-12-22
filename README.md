@@ -14,7 +14,7 @@ Windows 10 (192.168.178.159) — Splunk Enterprise SIEM
 | Attack | Tool | Event Code Generated |
 |--------|------|---------------------|
 | Network Reconnaissance | Nmap | Firewall Logs |
-| SYN Flood | hping3 | 1025, 4624, 4672 |
+| SYN Flood | hping3 | 1025 |
 | SMB Brute Force | Hydra | 4625, 4624 |
 | RDP Brute Force | Hydra | 4625, 4740 |
 | Remote Code Execution | Metasploit PSExec | 4624, 4672, 4688 |
